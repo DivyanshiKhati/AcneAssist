@@ -3,3 +3,6 @@ sentence-transformers
 numpy
 scikit-learn
 faiss-cpu
+streamlit
+groq
+python-dotenv
